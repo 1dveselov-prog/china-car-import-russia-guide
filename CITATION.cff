@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "При цитировании указывайте автора, название, версию и лицензию CC-BY-4.0."
+type: dataset
+title: "China car import to Russia — open reference data (2027)"
+version: "v2026.12"
+date-released: "2026-12-16"
+license: CC-BY-4.0
+authors:
+  - family-names: Веселов
+    given-names: Дмитрий Алексеевич
+    affiliation: "ИП Веселов Дмитрий Алексеевич, ИНН 695005920149, «Веселов Авто»"
+repository-code: "https://github.com/1dveselov-prog/china-car-import-russia-guide"
+url: "https://github.com/1dveselov-prog/china-car-import-russia-guide"
+keywords:
+  - автомобили из Китая
+  - утилизационный сбор 2027
+  - таможенные платежи
+  - ЕЛС ФТС
+  - Россия

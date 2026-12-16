@@ -1,0 +1,36 @@
+{
+  "rates_version": "2027.1.0",
+  "cbr_date": "2026-12-16",
+  "cbr_timestamp": "2026-12-16T11:30:00+03:00",
+  "fetched_at": "2026-12-16T11:00:00.000Z",
+  "source_status": "online",
+  "source_note": "Курсы ЦБ РФ получены с cbr-xml-daily.ru; банковский CNY — ЦБ + базовый спред из SSOT.",
+  "is_stale": false,
+  "cbr": {
+    "CNY": 12.3735,
+    "EUR": 89.6457,
+    "USD": 83.3603
+  },
+  "cbr_previous": {
+    "CNY": 12.3961,
+    "EUR": 90.3273,
+    "USD": 83.4818
+  },
+  "cbr_dates": {
+    "CNY": "2026-12-16T11:30:00+03:00",
+    "EUR": "2026-12-16T11:30:00+03:00",
+    "USD": "2026-12-16T11:30:00+03:00"
+  },
+  "bank": {
+    "cny": 13.5,
+    "cny_with_transfer_fee": 13.77,
+    "spread_rub": 1.13,
+    "transfer_fee_percent": 0.02,
+    "currency": "CNY",
+    "basis": "cbr_plus_ssot_base_spread"
+  },
+  "customs_uses": "cbr",
+  "bank_uses": "bank.cny",
+  "disclaimer": "Справочная информация для предварительного расчёта, не публичная оферта и не юридическое заключение. Ставку года определяет дата регистрации таможенной декларации; точные платежи подтверждает декларант по документам сделки.",
+  "fingerprint": "{\"rates_version\":\"2027.1.0\",\"cbr_date\":\"2026-12-16\",\"cbr_timestamp\":\"2026-12-16T11:30:00+03:00\",\"cbr\":{\"CNY\":12.3735,\"EUR\":89.6457,\"USD\":83.3603},\"cbr_previous\":{\"CNY\":12.3961,\"EUR\":90.3273,\"USD\":83.4818},\"banking\":{\"spreadRub\":1.13,\"transferFeePercent\":0.02,\"bankCny\":13.5,\"bankCnyWithTransferFee\":13.77}}"
+}

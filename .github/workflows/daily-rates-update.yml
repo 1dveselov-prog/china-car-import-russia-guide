@@ -1,0 +1,28 @@
+name: daily-rates-update
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull dated public rates snapshot
+        run: |
+          curl -fsSL "https://xn----8sbec4dxa.xn--p1ai/datasets/rates_live.json" -o data/rates_live.json
+      - name: Validate
+        run: node validate-data.mjs
+      - name: Commit changed snapshot
+        run: |
+          if git diff --quiet -- data/rates_live.json; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/rates_live.json
+          git commit -m "data: update dated CBR rates snapshot"
+          git push

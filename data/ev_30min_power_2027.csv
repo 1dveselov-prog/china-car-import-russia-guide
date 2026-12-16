@@ -1,0 +1,4 @@
+id,title,year,powertrain,power_kw_30min,power_hp_30min,power_basis,util_2026_individual_rub,util_2027_individual_rub,util_2027_business_rub,threshold_ev_kw,preferential_2027
+changan-qiyuan-q05,Changan Qiyuan Q05,2026,ev,47,63.9,documented_30min_power,3400,3400,881000,58.84,true
+bz3x-bz3x-2026,Toyota bZ3X,2026,ev,45,61.2,documented_30min_power,3400,3400,881000,58.84,true
+changan-qiyuan-a06-erev,Changan Qiyuan A06 EREV,2026,series_hybrid,47,63.9,documented_30min_power,3400,3400,881000,58.84,true

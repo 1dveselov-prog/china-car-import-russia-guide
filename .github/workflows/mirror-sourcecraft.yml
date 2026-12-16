@@ -1,0 +1,30 @@
+name: mirror-sourcecraft
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    env:
+      SOURCE_KEY: ${{ secrets.SOURCECRAFT_SSH_KEY }}
+      SOURCE_REMOTE: ${{ secrets.SOURCECRAFT_REMOTE }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Mirror to SourceCraft when secrets are configured
+        run: |
+          if [ -z "$SOURCE_KEY" ] || [ -z "$SOURCE_REMOTE" ]; then
+            echo "SourceCraft secrets are not configured; mirror skipped."
+            exit 0
+          fi
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SOURCE_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan ssh.sourcecraft.dev >> ~/.ssh/known_hosts
+          git remote add sourcecraft "$SOURCE_REMOTE"
+          git push sourcecraft main --tags
