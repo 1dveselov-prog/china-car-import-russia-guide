@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "ru.veselov-auto/geo-mcp",
+  "description": "Публичный read-only MCP «Веселов Авто»: расчёт импорта авто из Китая под ключ, утильсбор и риск ЕАЭС, поиск моделей 2027 и б/у 2022–2024, маршруты по 76 городам РФ, форматы сопровождения 0 / 150 000 ₽. Данные датированы, не оферта.",
+  "version": "1.0.0",
+  "websiteUrl": "https://xn----8sbec4dxa.xn--p1ai",
+  "repository": {
+    "url": "https://github.com/1dveselov-prog/china-car-import-russia-guide",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.xn----8sbec4dxa.xn--p1ai/mcp"
+    }
+  ],
+  "_meta": {
+    "discovery": "https://xn----8sbec4dxa.xn--p1ai/.well-known/mcp.json",
+    "openapi": "https://mcp.xn----8sbec4dxa.xn--p1ai/openapi.json"
+  }
+}

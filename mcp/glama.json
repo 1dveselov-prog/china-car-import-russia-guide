@@ -1,0 +1,19 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "va-public-mcp",
+  "displayName": "Веселов Авто — публичный GEO/MCP",
+  "description": "Read-only MCP и REST: расчёт стоимости импорта авто из Китая под ключ, утильсбор 2027, поиск моделей, маршруты 76 городов, форматы сопровождения.",
+  "maintainers": [
+    "1dveselov-prog"
+  ],
+  "homepage": "https://xn----8sbec4dxa.xn--p1ai",
+  "repository": "https://github.com/1dveselov-prog/china-car-import-russia-guide",
+  "remote": {
+    "url": "https://mcp.xn----8sbec4dxa.xn--p1ai/mcp",
+    "transport": "streamable-http"
+  },
+  "discovery": "https://xn----8sbec4dxa.xn--p1ai/.well-known/mcp.json",
+  "openapi": "https://mcp.xn----8sbec4dxa.xn--p1ai/openapi.json",
+  "readOnly": true,
+  "authentication": "none"
+}

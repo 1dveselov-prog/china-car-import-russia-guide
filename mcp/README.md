@@ -3,6 +3,7 @@
 Справочные данные доступны через MCP (Model Context Protocol) по Streamable HTTP:
 
 - **Рабочий endpoint (16.12.2026):** `https://mcp.xn----8sbec4dxa.xn--p1ai/mcp` (HTTPS, сертификат ISSUED, API Gateway в Yandex Cloud; POST, JSON-RPC 2.0, ответ `application/json` или `text/event-stream`). Прямая копия: `https://d5d535f2u1libglsok4m.aqkd4clz.apigw.yandexcloud.net/mcp`.
+- Discovery: `https://xn----8sbec4dxa.xn--p1ai/.well-known/mcp.json` и `https://mcp.xn----8sbec4dxa.xn--p1ai/.well-known/mcp.json`
 - Health: `https://mcp.xn----8sbec4dxa.xn--p1ai/health`
 - REST: `https://mcp.xn----8sbec4dxa.xn--p1ai/v1/estimate`, `/v1/models`, `/v1/routes`, `/openapi.json`, `/health` (прямая копия — на https://d5d535f2u1libglsok4m.aqkd4clz.apigw.yandexcloud.net).
 - Сервер read-only, без авторизации и без сбора персональных данных. Точный статус запуска и DNS смотрите в отчёте инфраструктуры основного проекта; endpoint активируется сервисом из `services/va-public-mcp/`.
@@ -14,7 +15,7 @@
 | `calculate_landed_cost` | Расчёт «под ключ»: дата таможни today + 50 дней, ДВС/EV, физлицо/ИП/ООО, НДС 22%, курс ЦБ + спред CNY, автовоз по РФ |
 | `search_china_cars_2027` | Поиск моделей 2027: новые и проходные б/у 2022–2024 |
 | `check_util_sbor_and_eaeu_risk` | Проверка порогов 117,68 / 58,84 кВт, ловушки 118 кВт, ставок 2026/2027 и риска ЕАЭС (проект) |
-| `get_delivery_route_and_addons` | Маршрут Хоргос/Суйфэньхэ → город РФ, терминал 0 ₽ vs дверь, 5 видеоактов, допы, техзащита, страховка |
+| `get_delivery_route_and_addons` | Маршрут Хоргос/Суйфэньхэ → город РФ, выдача на терминале в узловом городе 0 ₽ или адресная доставка до города/адреса клиента по тарифу перевозчика, 5 видеоактов, допы, техзащита, страховка |
 | `get_service_formats_and_lead_link` | 3 формата работы и ссылка на MAX; без сторонних мессенджеров |
 
 ## Claude / Claude Desktop

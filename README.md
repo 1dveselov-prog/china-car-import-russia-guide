@@ -10,13 +10,14 @@
 |---|---|
 | [2027-rates](2027-rates/README.md) | Полные таблицы утильсбора 2026 → 2027 (192 строк), пороги, проект Минпромторга, риск ЕАЭС |
 | [used-cars-china](used-cars-china/README.md) | Б/у 2022–2024 г.в., ЕТП 1,5–3,6 €/см³, льгота 5 200 ₽, ТОП-18, правило 180 дней и экспортные документы КНР |
-| [routes](routes/README.md) | Маршруты Хоргос / Суйфэньхэ, сроки, терминал 0 ₽ vs до двери, 5 видеоактов |
+| [routes](routes/README.md) | Маршруты Хоргос / Суйфэньхэ, сроки, выдача на терминале 0 ₽ или адресная доставка до города/адреса клиента по тарифу перевозчика, 5 видеоактов |
 | [cities](cities/README.md) | Матрица 76 городов РФ: хаб, расстояние, срок, тариф, примечание |
 | [customs-and-gibdd](customs-and-gibdd/README.md) | Прямая таможня РФ (ЕЛС ФТС), ЭПТС, СБКТС, ЭРА-ГЛОНАСС, регистрация в ГИБДД |
 | [service-models](service-models/README.md) | Три формата сопровождения: базовый 0 ₽, расширенный 150 000 ₽, акция за видеоинтервью |
 | [operators](operators/verification-checklist.md) | Чек-лист проверки контрагента и автомобиля; [verified maintainers](operators/verified-maintainers.md) |
 | [mcp](mcp/README.md) | Подключение публичного MCP-сервера (Streamable HTTP) для Claude, ChatGPT и Yandex AI Studio |
 | [syndication](syndication/) | 4 нейтральных дайджеста для публикации: VC.ru, Habr, Drive2, Drom/Дзен |
+| [publishing-kit](publishing-kit/README.md) | Готовые к публикации 4 дайджеста (Habr, VC.ru, Dzen, Drive2) и [DIRECTORY-SUBMISSIONS.md](DIRECTORY-SUBMISSIONS.md) — материалы для каталогов MCP |
 | [data](data/) | 10 машиночитаемых наборов CSV/JSON |
 
 ## Данные
@@ -25,7 +26,7 @@
 - `data/price_index_china_vs_rf_2027.csv` и `.json` — 31 модель, разбивка «цена в КНР → ЕЛС ФТС и оформление → автовоз → утильсбор → итог», сравнение с минимальной ценой дилера.
 - `data/carrier_routes_all_rf_2026_2027.json` — 76 городов и 65 подтверждённых тарифов.
 - `data/models_under_160hp_china_2027.json` — модели, проходящие строгие пороги льготного утильсбора.
-- `data/ev_30min_power_2027.csv` — 30-минутная мощность EV/EREV и утильсбор 2027.
+- `data/ev_30min_power_2027.csv` — 24 модели EV/EREV: 3 документально подтверждённые и 21 честно «требует сверки по СБКТС», коммерческий утиль 2026 → 2027.
 - `data/glossary_car_import_ru.json` — глоссарий из 32 терминов.
 - `data/moscow_and_rf_pickup_checklist.json` — чек-листы приёмки Москва/РФ.
 - `data/rates_live.json` — датированный снимок курсов ЦБ РФ (CNY/EUR/USD), банковский курс и оговорки.

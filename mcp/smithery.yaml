@@ -1,0 +1,13 @@
+# Готовый манифест для каталога Smithery (remote Streamable HTTP). Публикация требует аккаунта Smithery.
+name: va-public-mcp
+displayName: "Веселов Авто — GEO/MCP"
+description: "Read-only MCP: импорт авто из Китая, утильсбор 2027, 118 кВт, EV 30-мин, 76 городов РФ, форматы 0 / 150 000 ₽."
+remote:
+  url: https://mcp.xn----8sbec4dxa.xn--p1ai/mcp
+  transport: streamable-http
+homepage: https://xn----8sbec4dxa.xn--p1ai
+repository: https://github.com/1dveselov-prog/china-car-import-russia-guide
+license: CC-BY-4.0
+categories: [automotive, finance, logistics, reference]
+authentication: none
+readOnly: true

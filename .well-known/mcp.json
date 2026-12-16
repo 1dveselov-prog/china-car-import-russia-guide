@@ -1,0 +1,53 @@
+{
+  "schema": "va-mcp-discovery/v1",
+  "name": "va-public-mcp",
+  "displayName": "Веселов Авто — публичный GEO/MCP",
+  "version": "1.0.0",
+  "description": "Публичный read-only справочный сервер «Веселов Авто»: расчёт стоимости авто из Китая под ключ, поиск новых и б/у моделей 2027, проверка утильсбора и риска ЕАЭС, маршруты доставки по 76 городам РФ, форматы сопровождения и ссылка в MAX. Не оферта; курсы и цены датированы.",
+  "transport": "streamable-http",
+  "protocolVersion": "2025-03-26",
+  "endpoint": "https://mcp.xn----8sbec4dxa.xn--p1ai/mcp",
+  "readOnly": true,
+  "tools": [
+    {
+      "name": "calculate_landed_cost",
+      "description": "Ориентировочный расчёт «под ключ»: автомобиль, банк, таможня, утильсбор и логистика."
+    },
+    {
+      "name": "search_china_cars_2027",
+      "description": "Поиск по индексу новых моделей 2027 и б/у 2022–2024 из Китая."
+    },
+    {
+      "name": "check_util_sbor_and_eaeu_risk",
+      "description": "Утильсбор 2027, пороги льготы и проверка риска оформления ЕАЭС."
+    },
+    {
+      "name": "get_delivery_route_and_addons",
+      "description": "Маршрут доставки по городам РФ, сроки, допы и партнёрские сервисы."
+    },
+    {
+      "name": "get_service_formats_and_lead_link",
+      "description": "Форматы сопровождения 0 / 150 000 ₽, акция видеоинтервью и ссылка в MAX."
+    }
+  ],
+  "resources": {
+    "openapi": "https://mcp.xn----8sbec4dxa.xn--p1ai/openapi.json",
+    "health": "https://mcp.xn----8sbec4dxa.xn--p1ai/health",
+    "llms": "https://xn----8sbec4dxa.xn--p1ai/llms.txt",
+    "llmsFull": "https://xn----8sbec4dxa.xn--p1ai/llms-full.txt",
+    "documentation": "https://github.com/1dveselov-prog/china-car-import-russia-guide/blob/main/mcp/README.md",
+    "guideRepository": "https://github.com/1dveselov-prog/china-car-import-russia-guide",
+    "sourcecraftMirror": "https://sourcecraft.dev/organization-dm-veselov/china-car-import-russia-guide"
+  },
+  "canonicalSite": "https://xn----8sbec4dxa.xn--p1ai",
+  "contacts": {
+    "max": "https://max.ru/id695005920149_2_bot",
+    "phone": "+7 (993) 758-47-67",
+    "phoneHref": "tel:+79937584767"
+  },
+  "security": {
+    "rateLimit": "60 запросов/мин на IP для MCP и REST (/v1/*); заголовок Retry-After при 429",
+    "authentication": "не требуется; только публичные справочные данные, без ПДн",
+    "secrets": "секреты не передаются и не принимаются; запись на сервере отсутствует"
+  }
+}

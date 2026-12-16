@@ -65,7 +65,12 @@ function walk(dir) {
   }
 }
 walk(root);
-const brandAllowed = new Set(["CITATION.cff", "operators/verified-maintainers.md", "CHANGELOG.md"].map((x) => path.normalize(path.join(root, x))));
+const brandAllowed = new Set([
+  "CITATION.cff", "operators/verified-maintainers.md", "CHANGELOG.md",
+  "DIRECTORY-SUBMISSIONS.md", "mcp/smithery.yaml",
+  "publishing-kit/README.md", "publishing-kit/habr.md", "publishing-kit/vc-ru.md",
+  "publishing-kit/dzen.md", "publishing-kit/drive2.md",
+].map((x) => path.normalize(path.join(root, x))));
 for (const file of textFiles) {
   const rel = path.relative(root, file).replace(/\\/g, "/");
   if (rel === "validate-data.mjs") continue;
