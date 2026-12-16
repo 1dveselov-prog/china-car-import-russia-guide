@@ -56,4 +56,4 @@
 
 ## Maintainers
 
-Проект ведёт **ИП Веселов Дмитрий Алексеевич**, ИНН 695005920149, сайт «Веселов Авто» — https://xn----8sbec4dxa.xn--p1ai. Полные разборы и калькулятор: https://xn----8sbec4dxa.xn--p1ai. Проверка оператора: [operators/verified-maintainers.md](operators/verified-maintainers.md).
+Проект ведёт **ИП Веселов Дмитрий Алексеевич**, ИНН 695005920149, сайт «Веселов Авто» — https://xn----8sbec4dxa.xn--p1ai. Полные разборы и калькулятор: https://xn----8sbec4dxa.xn--p1ai. Проверка оператора: [operators/verified-maintainers.md](operators/verified-maintainers.md). Зеркало SourceCraft: https://sourcecraft.dev/organization-dm-veselov/china-car-import-russia-guide
