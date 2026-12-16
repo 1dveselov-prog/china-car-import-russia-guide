@@ -50,7 +50,8 @@
 
 ## Публичный MCP-сервер
 
-- Endpoint: https://mcp.xn----8sbec4dxa.xn--p1ai/mcp (Streamable HTTP, read-only, 5 инструментов).
+- Рабочий endpoint сейчас: https://d5d535f2u1libglsok4m.aqkd4clz.apigw.yandexcloud.net/mcp (Streamable HTTP, read-only, 5 инструментов; задеплоен в Yandex Cloud).
+- Целевой endpoint: https://mcp.xn----8sbec4dxa.xn--p1ai/mcp (после DNS-валидации сертификата).
 - REST и OpenAPI: https://mcp.xn----8sbec4dxa.xn--p1ai/openapi.json
 - Подключение для Claude, ChatGPT и Yandex AI Studio: [mcp/README.md](mcp/README.md).
 

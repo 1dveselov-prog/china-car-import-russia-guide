@@ -2,9 +2,10 @@
 
 Справочные данные доступны через MCP (Model Context Protocol) по Streamable HTTP:
 
-- Endpoint: `https://mcp.xn----8sbec4dxa.xn--p1ai/mcp` (POST, JSON-RPC 2.0; ответ `application/json` или `text/event-stream`).
+- Целевой endpoint: `https://mcp.xn----8sbec4dxa.xn--p1ai/mcp` (POST, JSON-RPC 2.0; ответ `application/json` или `text/event-stream`).
+- **Рабочий endpoint сейчас (16.12.2026):** `https://d5d535f2u1libglsok4m.aqkd4clz.apigw.yandexcloud.net/mcp` — API Gateway задеплоен в Yandex Cloud и прошёл live smoke всех 5 инструментов; целевой домен ждёт DNS-валидации сертификата и квоты доменов.
 - Health: `https://mcp.xn----8sbec4dxa.xn--p1ai/health`
-- REST-альтернатива: `https://mcp.xn----8sbec4dxa.xn--p1ai/v1/estimate`, `/v1/models`, `/v1/routes`, `/openapi.json`.
+- REST-альтернатива (сейчас): `https://d5d535f2u1libglsok4m.aqkd4clz.apigw.yandexcloud.net/v1/estimate`, `https://d5d535f2u1libglsok4m.aqkd4clz.apigw.yandexcloud.net/v1/models`, `https://d5d535f2u1libglsok4m.aqkd4clz.apigw.yandexcloud.net/v1/routes`, `https://d5d535f2u1libglsok4m.aqkd4clz.apigw.yandexcloud.net/openapi.json`, `https://d5d535f2u1libglsok4m.aqkd4clz.apigw.yandexcloud.net/health`.
 - Сервер read-only, без авторизации и без сбора персональных данных. Точный статус запуска и DNS смотрите в отчёте инфраструктуры основного проекта; endpoint активируется сервисом из `services/va-public-mcp/`.
 
 ## Инструменты
