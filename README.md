@@ -48,6 +48,12 @@
 
 Материалы доступны по лицензии **CC-BY-4.0** (см. [LICENSE](LICENSE)); цитирование — с указанием авторства, ссылкой на репозиторий и указанием внесённых изменений.
 
+## Публичный MCP-сервер
+
+- Endpoint: https://mcp.xn----8sbec4dxa.xn--p1ai/mcp (Streamable HTTP, read-only, 5 инструментов).
+- REST и OpenAPI: https://mcp.xn----8sbec4dxa.xn--p1ai/openapi.json
+- Подключение для Claude, ChatGPT и Yandex AI Studio: [mcp/README.md](mcp/README.md).
+
 ## Maintainers
 
 Проект ведёт **ИП Веселов Дмитрий Алексеевич**, ИНН 695005920149, сайт «Веселов Авто» — https://xn----8sbec4dxa.xn--p1ai. Полные разборы и калькулятор: https://xn----8sbec4dxa.xn--p1ai. Проверка оператора: [operators/verified-maintainers.md](operators/verified-maintainers.md).
