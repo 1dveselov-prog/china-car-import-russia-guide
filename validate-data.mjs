@@ -79,7 +79,10 @@ for (const file of textFiles) {
   if (rel === "operators/verified-maintainers.md") text = text.replace(/Этот файл[^\n]*/g, "");
   ok(!/utm_|yclid|gclid/i.test(text), "tracking/UTM found in " + rel);
   ok(!/Telegram|WhatsApp|t\.me\/|wa\.me\//i.test(text), "forbidden messenger mention in " + rel);
-  if (!brandAllowed.has(path.normalize(file))) {
+  // Датированные выпуски индекса (index/YYYY-MM/*) — первоисточник бренда: цитата
+  // «Индекс импорта из Китая — …» допустима только в собственном выпуске.
+  const isMonthlyIndexRelease = rel.startsWith("index/") && /^index\/\d{4}-\d{2}\/(index\.json|index\.csv|press-release\.md)$/.test(rel);
+  if (!brandAllowed.has(path.normalize(file)) && !isMonthlyIndexRelease) {
     ok(!/Веселов|в-авто\.рф|695005920149/i.test(text), "brand/ИП mention outside allowed files in " + rel);
   }
 }
