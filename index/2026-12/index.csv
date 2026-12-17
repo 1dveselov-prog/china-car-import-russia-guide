@@ -1,0 +1,32 @@
+id,title,year,bodystyle,powertrain,power_kw,power_hp,engine_cc,price_china_cny,price_china_rub,customs_clearance_rub,logistics_rub,util_2027_individual_rub,util_2027_commercial_rub,total_2027_rub,dealer_min_rub,dealer_status,savings_vs_dealer_min_rub,preferential_2027,source_revision
+mazda-cx5-2025,Mazda CX-5,2025,Кроссовер,ice,114,155,1998,117000,1378377,785559,145496,3400,880800,2312832,2599000,estimateBelowDealerMin,286168,true,ruibaituo-20261109-2cb6852754a4-r23
+honda-xrv-2024,Honda XR-V,2024,Компактный кроссовер,ice,91,123.7,1498,106000,1248786,729987,145496,3400,880800,2127669,2580000,estimateBelowDealerMin,452331,true,ruibaituo-20261203-f39992f64b49-r22
+vw-t-roc-2026,VW T-Roc,2026,Компактный кроссовер,ice,110,149.6,1395,102000,1201662,709779,145496,3400,880800,2060337,2405000,estimateBelowDealerMin,344663,true,ruibaituo-20261109-2cb6852754a4-r28
+jetta-vs5-2025,Jetta VS5,2025,Компактный кроссовер,ice,110,149.6,1395,93000,1095633,605170,145496,3400,880800,1849699,1990000,estimateBelowDealerMin,140301,true,ruibaituo-20261210-180d-r75292
+vw-tharu-2026,Volkswagen Tharu,2026,Компактный кроссовер,ice,81,110.1,1498,70000,824670,604372,145496,3400,880800,1577938,2460000,estimateBelowDealerMin,882062,true,ruibaituo-20260928-8672293f7dbc-r4
+toyota-corolla-cross-2026,Toyota Corolla Cross,2026,Компактный кроссовер,parallel_hybrid,125.77,171,1987,120180,1167261,748820,145496,990000,990000,3051577,3040000,estimateAboveDealerMin,-11577,false,ruibaituo-20261109-2cb6852754a4-r10
+kia-k3-2024,Kia K3,2024,Седан,ice,84.5,114.9,1498,82000,966042,604797,145496,3400,880800,1719735,2120000,estimateBelowDealerMin,400265,true,ruibaituo-20261109-2cb6852754a4-r13
+kia-sportage-2025,Kia Sportage,2025,Кроссовер,ice,147,199.9,1498,137880,1624364,893892,145496,1048000,1048000,3711752,3000000,estimateAboveDealerMin,-711752,false,ruibaituo-20261109-2cb6852754a4-r16
+kia-seltos-2026,Kia Seltos,2026,Компактный кроссовер,ice,84.4,114.8,1498,86000,1013166,620305,145496,3400,880800,1782367,2130000,estimateBelowDealerMin,347633,true,ruibaituo-20261109-2cb6852754a4-r17
+kia-kx1-2026,Kia KX1,2026,Компактный кроссовер,ice,73.6,100.1,1368,68500,806999,566907,145496,3400,880800,1522802,1650000,estimateBelowDealerMin,127198,true,ruibaituo-20261109-2cb6852754a4-r20
+geely-coolray-2025,Geely Coolray,2025,Компактный кроссовер,ice,93,126.4,1499,71000,836451,604696,145496,3400,880800,1590043,1942493,estimateBelowDealerMin,352450,true,ruibaituo-20260928-8672293f7dbc-r19
+geely-coolray-2027,Geely Coolray,2027,Компактный кроссовер,ice,93,126.4,1499,78000,918918,569494,145496,3400,880800,1637308,,no_comparable_snapshot,,true,ruibaituo-20261210-180d-r79392
+jetta-vs8-2026,Jetta VS8,2026,Кроссовер,ice,110,149.6,1395,103000,1213443,664333,145496,3400,880800,2026672,,no_comparable_snapshot,,true,ruibaituo-20261210-180d-r73166
+changan-uni-z-2026,Changan UNI-Z,2026,Кроссовер,ice,108.1,147,1500,94000,1107414,610222,145496,3400,880800,1866532,1490000,estimateAboveDealerMin,-376532,true,ruibaituo-20261210-180d-r76656
+nissan-qashqai-2025,Nissan Qashqai,2025,Кроссовер,ice,111,150.9,2000,93000,1095633,763711,145496,3400,880800,2008240,2200000,estimateBelowDealerMin,191760,true,ruibaituo-20261210-180d-r73478
+nissan-x-trail-2025,Nissan X-Trail,2025,Кроссовер,ice,111,150.9,2000,117000,1378377,784564,145496,3400,880800,2311837,2490000,estimateBelowDealerMin,178163,true,ruibaituo-20261210-180d-r73627
+toyota-frontlander-2026,Toyota Frontlander,2026,Кроссовер,ice,126,171.3,2000,96100,1132154,752456,145496,990000,990000,3020106,3340000,estimateBelowDealerMin,319894,false,ruibaituo-20261109-2cb6852754a4-r35
+lynk-co-06-2026,Lynk & Co 06,2026,Компактный кроссовер,ice,114,155,1500,111000,1307691,704748,145496,3400,880800,2161335,1980000,estimateAboveDealerMin,-181335,true,ruibaituo-20260824-582e0374cb87-r42
+changan-qiyuan-q05,Changan Qiyuan Q05,2026,Кроссовер,ev,47,63.9,,78000,918918,466620,145496,3400,881000,1534434,1885000,estimateBelowDealerMin,350566,true,ruibaituo-20260824-582e0374cb87-r44
+bz3x-bz3x-2026,Toyota bZ3X,2026,Кроссовер,ev,45,61.2,,133500,1572764,710983,145496,3400,881000,2432643,4150000,estimateBelowDealerMin,1717357,true,owner-confirmed-20260828-bz3x-bz3x-2026-430-air
+changan-eado-2025,Changan Eado PLUS,2025,Седан,ice,118,160.4,1392,86900,625191,460309,145496,990000,990000,2220996,1800000,estimateAboveDealerMin,-420996,false,
+toyota-camry-2027,Toyota Camry,2027,Седан,parallel_hybrid,149.31,203,1987,209800,1967066,1056344,145496,1048000,1048000,4216906,3350000,estimateAboveDealerMin,-866906,false,
+toyota-highlander-2026,Toyota Highlander,2026,Кроссовер,ice,182,247.5,1997,295800,2706621,1403405,145496,1111400,1111400,5366922,4465000,estimateAboveDealerMin,-901922,false,
+hyundai-elantra-2026,Hyundai Elantra,2026,Седан,ice,84.5,114.9,1497,112800,823423,568632,145496,3400,880800,1540951,1466320,estimateAboveDealerMin,-74631,true,
+gac-gs4-2026,GAC GS4,2026,Кроссовер,ice,114,155,1497,92800,1128394,657076,145496,3400,880800,1934366,2309300,estimateBelowDealerMin,374934,true,horgos-usd-20261029-r16
+toyota-rav4-2026,Toyota RAV4,2026,Кроссовер,ice,126,171.3,1987,172000,2026332,1100860,145496,990000,990000,4262688,3485000,estimateAboveDealerMin,-777688,false,ruibaituo-20261109-2cb6852754a4-r43
+changan-qiyuan-a06-erev,Changan Qiyuan A06 EREV,2026,Седан,series_hybrid,47,63.9,1497,148000,1743588,891670,145496,3400,881000,2784154,,no_comparable_snapshot,,true,ruibaituo-20260727-c5fc00e79693-r50
+volkswagen-magotan-2026,Volkswagen Magotan,2026,Седан,ice,110,149.6,1395,130000,1531530,851234,145496,3400,880800,2531660,3230000,estimateBelowDealerMin,698340,true,ruibaituo-20261109-2cb6852754a4-r45
+volkswagen-bora-2025,Volkswagen Bora,2025,Седан,ice,85,115.6,1197,70000,824670,539474,145496,3400,880800,1513040,2060000,estimateBelowDealerMin,546960,true,ruibaituo-20261109-2cb6852754a4-r44
+mazda-cx50-2026,Mazda CX-50,2026,Компактный кроссовер,ice,114,155,1998,146000,1720026,1052723,145496,3400,880800,2921645,3300000,estimateBelowDealerMin,378355,true,ruibaituo-20261109-2cb6852754a4-r46
+nissan-teana-2026,Nissan Teana,2026,Среднеразмерный седан,ice,115,156.4,1997,124000,1460844,819927,145496,3400,880800,2429667,2680000,estimateBelowDealerMin,250333,true,ruibaituo-20261210-180d-r75718
