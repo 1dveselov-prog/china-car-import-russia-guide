@@ -1,5 +1,5 @@
 id,title,year,powertrain,power_kw_30min,power_hp_30min,power_basis,util_2026_individual_rub,util_2027_individual_rub,util_2026_commercial_rub,util_2027_commercial_rub,threshold_ev_kw,preferential_2027,verification_status
-changan-qiyuan-q05,Changan Qiyuan Q05,2026,ev,47,63.9,documented_30min_power,3400,3400,800800,881000,58.84,true,documented_30min_power
+changan-qiyuan-q05,Changan Qiyuan Q05,2026,series_hybrid,47,63.9,documented_30min_power,3400,3400,800800,881000,58.84,true,documented_30min_power
 bz3x-bz3x-2026,Toyota bZ3X,2026,ev,45,61.2,documented_30min_power,3400,3400,800800,881000,58.84,true,documented_30min_power
 changan-qiyuan-a06-erev,Changan Qiyuan A06 EREV,2026,series_hybrid,47,63.9,documented_30min_power,3400,3400,800800,881000,58.84,true,documented_30min_power
 zeekr-001,Zeekr 001,,ev_or_erev,,,requires_sbktc_verification,,,991200,1090400,58.84,unconfirmed,requires_sbktc_verification

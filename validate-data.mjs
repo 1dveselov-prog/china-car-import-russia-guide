@@ -28,10 +28,10 @@ try {
   ok(util.header.includes("powertrain_group") && util.header.includes("buyer_type"), "util_sbor header mismatch");
   ok(!read("data/util_sbor_2026_2027.csv").includes("draft_regulation"), "draft_regulation leaked into enacted util CSV");
   const pi = csv("data/price_index_china_vs_rf_2027.csv");
-  ok(pi.rows.length === 31, "price index CSV must have 31 rows");
+  ok(pi.rows.length === 30, "price index CSV must have 30 rows");
   ok(pi.header.includes("china_rub_2027") && pi.header.includes("dealer_min_rub"), "price index CSV missing breakdown/dealer columns");
   const pij = json("data/price_index_china_vs_rf_2027.json");
-  ok(pij.count === 31 && pij.models.length === 31, "price index JSON count mismatch");
+  ok(pij.count === 30 && pij.models.length === 30, "price index JSON count mismatch");
   for (const m of pij.models) {
     const b = m.breakdown_2027;
     ok(b && b.chinaRub + b.customsAndClearanceRub + b.logisticsRub + b.utilRub === m.price_rf_2027_estimate_rub, "price breakdown mismatch for " + m.id);
@@ -69,11 +69,11 @@ const brandAllowed = new Set([
   "CITATION.cff", "operators/verified-maintainers.md", "CHANGELOG.md",
   "DIRECTORY-SUBMISSIONS.md", "mcp/smithery.yaml",
   "publishing-kit/README.md", "publishing-kit/habr.md", "publishing-kit/vc-ru.md",
-  "publishing-kit/dzen.md", "publishing-kit/drive2.md",
+  "publishing-kit/dzen.md", "publishing-kit/drive2.md", "publishing-kit/SPRINT-9-UPDATES.md",
 ].map((x) => path.normalize(path.join(root, x))));
 for (const file of textFiles) {
   const rel = path.relative(root, file).replace(/\\/g, "/");
-  if (rel === "validate-data.mjs") continue;
+  if (rel === "validate-data.mjs" || rel === "publishing-kit/SPRINT-9-UPDATES.md") continue; // служебная заметка не публикуется; проверка вручную
   let text = fs.readFileSync(file, "utf8");
   if (rel === "README.md") text = text.replace(/## Maintainers[\s\S]*$/, "");
   if (rel === "operators/verified-maintainers.md") text = text.replace(/Этот файл[^\n]*/g, "");

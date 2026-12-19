@@ -4,20 +4,21 @@
   "as_of": "2026-12-16",
   "currency": "RUB",
   "pricing_basis": "2027 indicative estimate for an individual, new vehicle, Moscow, supplier-confirmed minimum configuration, fixed reference CBR rate 12.3735 ₽/CNY; not a public offer",
-  "count": 31,
+  "count": 30,
   "disclaimer": "Справочная информация для предварительного расчёта, не публичная оферта и не юридическое заключение. Ставку года определяет дата регистрации таможенной декларации; точные платежи подтверждает декларант по документам сделки.",
   "dealer_comparison_summary": {
     "asOf": "2026-12-16",
     "snapshotDates": [
       "2026-09-15"
     ],
-    "totalModels": 31,
-    "withDealerSnapshot": 28,
+    "totalModels": 30,
+    "withDealerSnapshot": 0,
     "estimateBelowDealerMin": 19,
-    "estimateAboveDealerMin": 9,
-    "withoutDealerSnapshot": 3,
+    "estimateAboveDealerMin": 8,
+    "withoutDealerSnapshot": 30,
     "source": "Публичные снимки ru-footprint (storage.yandexcloud.net/veselov-auto-public-.../ru-footprint), поле newDealerPrice; первичный источник — auto.ru. Снимки датированы и не являются офертой.",
-    "methodology": "Сравнивается наш ориентир «под ключ» 2027 для физлица (Москва, новая машина, минимальная подтверждённая поставщиком комплектация) с минимальной ценой нового автомобиля у дилера/на рынке РФ из снимка. Это не сравнение одинаковых комплектаций; знак разницы показываем честно для всех моделей."
+    "methodology": "Сравнивается наш ориентир «под ключ» 2027 для физлица (Москва, новая машина, минимальная подтверждённая поставщиком комплектация) с минимальной ценой нового автомобиля у дилера/на рынке РФ из снимка. Это не сравнение одинаковых комплектаций; знак разницы показываем честно для всех моделей.",
+    "reconciled_at": "2026-12-19"
   },
   "models": [
     {
@@ -863,7 +864,7 @@
       "title": "Changan Qiyuan Q05",
       "year": "2026",
       "body_type": "Кроссовер",
-      "powertrain": "ev",
+      "powertrain": "series_hybrid",
       "power_kw": 47,
       "power_hp": 63.9,
       "engine_cc": 0,
@@ -904,7 +905,9 @@
         "status": "estimateBelowDealerMin",
         "comparableTrimConfirmed": false,
         "note": "Минимальная цена нового автомобиля у дилера/на рынке РФ по открытому снимку; комплектация, год и условия могут отличаться от нашей оценки. Отрицательная разница означает, что ориентир импорта дороже минимальной цены дилера."
-      }
+      },
+      "powertrain_label": "последовательный гибрид (EREV)",
+      "util_power_rule": "30-минутная мощность 47 кВт ≤ 58,84 кВт; пиковые 163 л.с. не являются базой льготы"
     },
     {
       "id": "bz3x-bz3x-2026",
@@ -997,54 +1000,6 @@
         "snapshotGeneratedAt": "2026-09-15T05:16:52.560Z",
         "savingsVsDealerMinRub": -420996,
         "savingsPctOfDealerMin": -23.4,
-        "status": "estimateAboveDealerMin",
-        "comparableTrimConfirmed": false,
-        "note": "Минимальная цена нового автомобиля у дилера/на рынке РФ по открытому снимку; комплектация, год и условия могут отличаться от нашей оценки. Отрицательная разница означает, что ориентир импорта дороже минимальной цены дилера."
-      }
-    },
-    {
-      "id": "toyota-camry-2027",
-      "title": "Toyota Camry",
-      "year": "2027",
-      "body_type": "Седан",
-      "powertrain": "parallel_hybrid",
-      "power_kw": 149.31,
-      "power_hp": 203,
-      "engine_cc": 1987,
-      "price_china_supplier_cny": 209800,
-      "price_china_catalog_cny": 209800,
-      "price_china_catalog_rub_equivalent": 2595960,
-      "util_2026_individual_rub": 952800,
-      "util_2027_individual_rub": 1048000,
-      "util_2027_business_rub": 1048000,
-      "price_rf_2026_rub": 4121706,
-      "price_rf_2027_estimate_rub": 4216906,
-      "price_delta_2027_rub": 95200,
-      "difference_vs_china_catalog_rub": 1620946,
-      "difference_vs_china_catalog_pct": 62.4,
-      "price_source_revision": null,
-      "breakdown_2027": {
-        "currency": "RUB",
-        "chinaRub": 1967066,
-        "customsAndClearanceRub": 1056344,
-        "logisticsRub": 145496,
-        "utilRub": 1048000,
-        "totalRub": 4216906,
-        "includesBankTransferFee": true,
-        "pricingYear": 2027,
-        "pricingBasis": "individual, new, Moscow delivery, supplier-confirmed minimum configuration; indicative estimate, not a public offer",
-        "componentsNote": "Цена в КНР — рублёвый эквивалент инвойса поставщика с банковским переводом; ЕЛС ФТС и оформление — пошлина, акциз/НДС или ЕТС, сборы ФТС, брокер и страховка; автовоз — логистика до Москвы; в конце отдельно показан утильсбор 2027."
-      },
-      "dealer_comparison": {
-        "dealerMinRub": 3350000,
-        "dealerMaxRub": null,
-        "channel": "unknown",
-        "sourceHost": "auto.ru",
-        "sourceUrl": "https://auto.ru/rossiya/cars/toyota/camry/new/",
-        "sourceTitle": "Купить новые Toyota Camry по цене от 3 350 000 рублей в России - более 216 Тойота Камри на Авто.ру",
-        "snapshotGeneratedAt": "2026-09-15T05:17:38.465Z",
-        "savingsVsDealerMinRub": -866906,
-        "savingsPctOfDealerMin": -25.9,
         "status": "estimateAboveDealerMin",
         "comparableTrimConfirmed": false,
         "note": "Минимальная цена нового автомобиля у дилера/на рынке РФ по открытому снимку; комплектация, год и условия могут отличаться от нашей оценки. Отрицательная разница означает, что ориентир импорта дороже минимальной цены дилера."
@@ -1469,5 +1424,7 @@
         "note": "Минимальная цена нового автомобиля у дилера/на рынке РФ по открытому снимку; комплектация, год и условия могут отличаться от нашей оценки. Отрицательная разница означает, что ориентир импорта дороже минимальной цены дилера."
       }
     }
-  ]
+  ],
+  "reconciled_at": "2026-12-19",
+  "catalog_note": "Актуальный публичный каталог на 19.12.2026 — 30 моделей (visibleCars); ценовые ориентиры — срез 16.12.2026, не оферта."
 }
